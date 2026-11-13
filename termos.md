@@ -1,11 +1,11 @@
 ---
-title: Termos de Uso do Nham Nham
+title: Termos de Uso do Nham!
 permalink: /termos/
 ---
 
 **Versão em vigor desde 13 de novembro de 2026.** As versões anteriores ficam no [histórico deste repositório](https://github.com/bscarpato/nham/commits/main/termos.md).
 
-Estes termos regem o uso do app Nham Nham, oferecido por **Bruno Senna Scarpato** (contato: [nhamrestaurants@gmail.com](mailto:nhamrestaurants@gmail.com)). Ao criar uma conta ou continuar usando o app, você concorda com eles e com a [Política de Privacidade](../privacidade/).
+Estes termos regem o uso do app Nham!, oferecido por **Bruno Senna Scarpato** (contato: [nhamrestaurants@gmail.com](mailto:nhamrestaurants@gmail.com)). Ao criar uma conta ou continuar usando o app, você concorda com eles e com a [Política de Privacidade](../privacidade/).
 
 ## Quem pode usar
 

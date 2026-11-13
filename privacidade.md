@@ -1,11 +1,11 @@
 ---
-title: Política de Privacidade do Nham Nham
+title: Política de Privacidade do Nham!
 permalink: /privacidade/
 ---
 
 **Versão em vigor desde 13 de novembro de 2026.** As versões anteriores ficam no [histórico deste repositório](https://github.com/bscarpato/nham/commits/main/privacidade.md).
 
-O Nham Nham é um app para registrar os restaurantes que você quer conhecer e os que já conheceu, avaliá-los e compartilhar listas com outras pessoas. Esta política explica quais dados o app trata, para quê, com quem, por quanto tempo, e como você exerce os seus direitos previstos na Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD).
+O Nham! é um app para registrar os restaurantes que você quer conhecer e os que já conheceu, avaliá-los e compartilhar listas com outras pessoas. Esta política explica quais dados o app trata, para quê, com quem, por quanto tempo, e como você exerce os seus direitos previstos na Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD).
 
 ## Quem é o responsável
 
