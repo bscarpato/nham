@@ -1,9 +1,7 @@
 ---
-title: Termos de Uso
+title: Termos de Uso do Nham Nham
 permalink: /termos/
 ---
-
-# Termos de Uso do Nham Nham
 
 **Versão em vigor desde 13 de novembro de 2026.** As versões anteriores ficam no [histórico deste repositório](https://github.com/bscarpato/nham/commits/main/termos.md).
 

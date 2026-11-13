@@ -1,9 +1,7 @@
 ---
-title: Política de Privacidade
+title: Política de Privacidade do Nham Nham
 permalink: /privacidade/
 ---
-
-# Política de Privacidade do Nham Nham
 
 **Versão em vigor desde 13 de novembro de 2026.** As versões anteriores ficam no [histórico deste repositório](https://github.com/bscarpato/nham/commits/main/privacidade.md).
 
