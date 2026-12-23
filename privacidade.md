@@ -58,7 +58,7 @@ Não vendemos os seus dados. Eles passam apenas pelos serviços que fazem o app 
 - **Apple (notificações)**: entrega os avisos no seu aparelho. O aviso leva o nome de quem começou a seguir você.
 - **Apple (iCloud)**: se o iCloud estiver ativo no aparelho, uma cópia da sua base fica na sua conta do iCloud, à qual nós não temos acesso.
 - **Google Cloud Vision**: recebe cada foto publicada para a checagem automática de conteúdo impróprio.
-- **Apple Maps** e **Google Places**: recebem o texto das buscas de lugares e, se você permitiu, a localização do aparelho, para devolver os resultados. Do Google, o nosso servidor guarda o identificador do lugar e, nesta fase de testes, uma cópia das fotos públicas do lugar que o Google fornece. Essas fotos não são suas nem ficam ligadas à sua conta.
+- **Apple Maps** e **Google Places**: recebem o texto das buscas de lugares e, se você permitiu, a localização do aparelho, para devolver os resultados.
 
 Alguns desses serviços processam os dados fora do Brasil, sob as garantias que eles oferecem para essas transferências. Também podemos fornecer dados quando a lei ou uma autoridade competente exigir.
 
