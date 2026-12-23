@@ -3,7 +3,7 @@ title: Termos de Uso do Nham!
 permalink: /termos/
 ---
 
-**Versão em vigor desde 13 de novembro de 2026.** As versões anteriores ficam no [histórico deste repositório](https://github.com/bscarpato/nham/commits/main/termos.md).
+**Versão em vigor desde 22 de dezembro de 2026.** As versões anteriores ficam no [histórico deste repositório](https://github.com/bscarpato/nham/commits/main/termos.md).
 
 Estes termos regem o uso do app Nham!, oferecido por **Bruno Senna Scarpato** (contato: [nhamrestaurants@gmail.com](mailto:nhamrestaurants@gmail.com)). Ao criar uma conta ou continuar usando o app, você concorda com eles e com a [Política de Privacidade](../privacidade/).
 
@@ -21,7 +21,7 @@ As informações sobre restaurantes (endereço, horários, nota do Google, nota 
 
 Você continua dono das fotos, avaliações e textos que coloca no app. Ao publicá-los, você nos dá uma licença **gratuita, mundial e não exclusiva** para:
 
-- **exibi-los no app**: as fotos na galeria pública do restaurante e nos seus lugares, com o seu Perfil; as avaliações na nota da comunidade e para quem pode vê-las;
+- **exibi-los no app**: as fotos na galeria pública do restaurante e nos seus lugares, com o seu Perfil; as avaliações na nota da comunidade e, com o seu Perfil, para quem tem conta no app;
 - **guardá-los, reduzi-los e adaptá-los** ao formato do app;
 - **usá-los internamente** em análises e para formar um acervo de imagens dos restaurantes.
 
